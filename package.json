@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-asf-search",
+  "version": "0.1.0",
+  "description": "ASF DAAC Search (Alaska Satellite Facility) MCP.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-asf-search": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "asf-search"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-asf-search.git"
+  },
+  "mcpName": "io.github.pipeworx-io/asf-search",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "asf-search",
+    "gatewaySlug": "asf-search",
+    "sourceHash": "v1-ccbee2e99234bb2e40a9229ea6055630516044d18bbd2bb2f9a415bc3f42e39b",
+    "sourceCommit": "8a0e74c6815ad57af3e87aef2e1aa29b69ad7f0d"
+  }
+}
